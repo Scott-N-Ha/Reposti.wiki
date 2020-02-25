@@ -27,13 +27,11 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `author_id` | integer | not null, indexed, foreign key
 `post_id` | integer | not null, indexed, foreign key
-`post_type_id` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 * `author_id` references `users`
 * `post_id` references `posts`
-* `post_type_id` references `post_types`
 * index on `author_id`
 
 ***
@@ -43,6 +41,7 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 ----------- |:---------:| -------:
 `id` | integer | not null, primary key
+`post_type_id` | integer | not null
 `title` | string |
 `body` | text |
 `reblogged` | boolean | not null
@@ -52,6 +51,7 @@ Column Name | Data Type | Details
 
 * Will use `ActiveStorage` for Images
 * Will use `ActiveStorage` for Videos
+* `post_type_id` references `post_types`
 
 ***
 
