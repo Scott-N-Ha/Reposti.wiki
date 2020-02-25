@@ -45,6 +45,8 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `title` | string |
 `body` | text |
+`reblogged` | boolean | not null
+`reblogged_id` | integer | 
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -58,10 +60,38 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 ----------- |:---------:| -------:
 `id` | integer | not null, primary key
-`liker_id` | integer | not null, foreign key
-`post_id` | integer | not null, foreign key
+`liker_id` | integer | not null, indexed, foreign key
+`post_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 * `liker_id` references `users`
 * `post_id` references `posts`
+
+***
+
+## `follows`
+
+Column Name | Data Type | Details
+----------- |:---------:| -------:
+`id` | integer | not null, primary key
+`follower_id` | integer | not null, indexed, foreign key
+`followee_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* `follower_id` references `users`
+* `followee_id` references `users`
+* index on `followee_id`
+
+***
+
+## `post_types`
+
+Column Name | Data Type | Details
+----------- |:---------:| -------:
+`id` | integer | not null, primary key
+`name` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
