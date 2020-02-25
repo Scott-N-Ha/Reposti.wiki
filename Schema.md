@@ -95,3 +95,15 @@ Column Name | Data Type | Details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
+***
+
+## `captions`
+
+Column Name | Data Type | Details
+----------- |:---------:| -------:
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`post_id` | integer | not null, foreign key
+`caption` | text | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
