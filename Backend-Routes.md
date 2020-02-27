@@ -1,0 +1,19 @@
+## HTML
+
+* `GET /` `StaticPagesController#root`
+
+## API Endpoints
+
+### **`users`**
+* `GET api/users` - Returns the user information of displayed followed profile's posts
+* `GET api/users/:userId/posts/` - Returns all posts from the current profile being viewed
+* `POST api/users` - Sign up
+
+### **`session`**
+* `POST api/session` - Login
+* `DELETE api/session` - Logout
+
+### **`posts`**
+* `GET api/posts/` - returns all posts from the profiles the current user is following
+
+### **`follows`**
