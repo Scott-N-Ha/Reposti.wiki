@@ -15,5 +15,11 @@
 
 ### **`posts`**
 * `GET api/posts/` - returns all posts from the profiles the current user is following
+* `POST api/posts/` - creates a new post
+* `PATCH api/posts/:id` - edits a post
+* `DELETE api/posts/:id` - deletes a post
 
 ### **`follows`**
+* `GET api/follows/` - returns all the follows of a certain user
+* `POST api/follows/` - creates a new follow
+* `DELETE api/follows/:id` - deletes a follow (unfollow)
