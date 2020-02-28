@@ -23,3 +23,8 @@
 * `GET api/follows/` - returns all the follows of a certain user
 * `POST api/follows/` - creates a new follow
 * `DELETE api/follows/:id` - deletes a follow (unfollow)
+
+### **`likes`**
+* `GET api/likes/` - returns all likes for a post
+* `POST api/likes/` - creates a new like
+* `DELETE api/likes/:id` - deletes a like
