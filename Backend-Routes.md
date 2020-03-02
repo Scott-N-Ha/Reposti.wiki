@@ -5,7 +5,7 @@
 ## API Endpoints
 
 ### **`users`**
-* `GET api/users` - Returns the user information of displayed followed profile's posts
+* `GET api/users/:id` - Returns the user information and their posts
 * `POST api/users` - Sign up
 
 ### **`session`**
